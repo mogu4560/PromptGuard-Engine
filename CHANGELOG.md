@@ -164,3 +164,4 @@
 - [2026-04-29T09:10:13] Tune hyperparameters and inference latency thresholds (v1.34)
 - [2026-05-01T17:14:38] Optimize internal query caching and vector calculations (v1.35)
 - [2025-07-22T10:38:18] Fix minor formatting and docstring type hints (v1.1)
+- [2025-07-25T18:44:14] Add benchmark profile generator and validation dataset (v1.2)
