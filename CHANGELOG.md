@@ -166,3 +166,4 @@
 - [2025-07-22T10:38:18] Fix minor formatting and docstring type hints (v1.1)
 - [2025-07-25T18:44:14] Add benchmark profile generator and validation dataset (v1.2)
 - [2025-07-28T12:08:26] Fix minor formatting and docstring type hints (v1.3)
+- [2025-08-01T10:49:43] Add additional unit tests and integration edge-case handlers (v1.4)
