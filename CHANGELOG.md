@@ -175,3 +175,4 @@
 - [2025-08-20T21:38:47] Fix minor formatting and docstring type hints (v1.10)
 - [2025-08-23T11:36:49] Fix minor formatting and docstring type hints (v1.11)
 - [2025-08-26T09:51:10] Refactor core module performance and memory allocation (v1.12)
+- [2025-08-29T12:23:22] Add benchmark profile generator and validation dataset (v1.13)
