@@ -179,3 +179,4 @@
 - [2025-09-02T16:32:38] Improve API response latency and payload sanitization (v1.14)
 - [2025-09-06T15:42:57] Add additional unit tests and integration edge-case handlers (v1.15)
 - [2025-09-09T18:51:52] Enhance logging metrics and Prometheus exporter rules (v1.16)
+- [2025-09-12T21:44:59] Fix minor formatting and docstring type hints (v1.17)
