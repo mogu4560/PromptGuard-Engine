@@ -187,3 +187,4 @@
 - [2025-09-29T17:48:14] Improve API response latency and payload sanitization (v1.22)
 - [2025-10-02T21:45:01] Update dependency configurations and security policy (v1.23)
 - [2025-10-06T17:14:30] Refactor core module performance and memory allocation (v1.24)
+- [2025-10-09T20:43:51] Update README architecture diagrams and quickstart commands (v1.25)
