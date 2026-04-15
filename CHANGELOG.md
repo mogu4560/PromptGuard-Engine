@@ -189,3 +189,4 @@
 - [2025-10-06T17:14:30] Refactor core module performance and memory allocation (v1.24)
 - [2025-10-09T20:43:51] Update README architecture diagrams and quickstart commands (v1.25)
 - [2026-04-12T16:23:17] Tune hyperparameters and inference latency thresholds (v1.26)
+- [2026-04-15T14:19:30] Enhance logging metrics and Prometheus exporter rules (v1.27)
